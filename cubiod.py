@@ -1,0 +1,5 @@
+l = int(input("Enter length"))
+w = int(input("Enter width"))
+h = int(input("Enter height"))
+area = 2*(l*w + w*h + l*h)
+print("The area of a cubiod is:", area)
